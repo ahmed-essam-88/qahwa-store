@@ -5,8 +5,8 @@ export const dynamic = 'force-dynamic';
 
 // Privacy: nothing the customer types into the form reaches this endpoint.
 // The browser sends only what the shop needs to fulfil the order: items,
-// quantity, amount, transfer reference. Name, phone and address stay in the
-// browser and go to the owner privately on WhatsApp.
+// quantity and amount. Name, phone, address, note and the transfer reference
+// stay in the browser and go to the owner privately on WhatsApp.
 export async function POST(req) {
   try {
     const body = await req.json();
@@ -29,7 +29,6 @@ export async function POST(req) {
       items: clean,
       qty: clean.reduce((n, i) => n + i.qty, 0),
       total: Number(body.total) || clean.reduce((s, i) => s + i.price * i.qty, 0),
-      reference: String(body.reference || '').slice(0, 80),
       method: 'manual-transfer',
       status: 'pending',
     };

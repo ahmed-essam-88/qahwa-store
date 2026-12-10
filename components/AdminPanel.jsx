@@ -119,17 +119,15 @@ export default function AdminPanel({ d }) {
         </div>
       ) : (
         <table className="admin-table">
-          <thead><tr><th>ID</th><th>Items</th><th>{d.admin.qty}</th><th>{d.admin.total}</th><th>{d.admin.ref}</th><th>{d.admin.status}</th></tr></thead>
+          <thead><tr><th>ID</th><th>Items</th><th>{d.admin.qty}</th><th>{d.admin.total}</th><th>{d.admin.status}</th></tr></thead>
           <tbody>
-            {orders.length === 0 ? <tr><td colSpan="6" className="muted">No orders yet.</td></tr> : null}
+            {orders.length === 0 ? <tr><td colSpan="5" className="muted">No orders yet.</td></tr> : null}
             {orders.map((o) => (
               <tr key={o.id}>
                 <td dir="ltr">{o.id}<div className="muted" style={{ fontSize: 11 }}>{new Date(o.createdAt).toLocaleString()}</div></td>
                 <td>{(o.items || []).map((i) => `${i.name} x ${i.qty}`).join(', ')}</td>
                 <td>{o.qty || (o.items || []).reduce((n, i) => n + (i.qty || 0), 0)}</td>
-                <td>{o.items.map((i) => `${i.slug} ×${i.qty}`).join(', ')}</td>
                 <td>{o.total} EGP</td>
-                <td dir="ltr">{o.reference || '—'}</td>
                 <td style={{ whiteSpace: 'nowrap' }}>
                   <select value={o.status} onChange={(e) => setStatus(o.id, e.target.value)}>
                     <option value="pending">{d.order.pending}</option>

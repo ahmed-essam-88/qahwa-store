@@ -22,13 +22,14 @@ export default function CheckoutForm({ locale, d }) {
     if (!form.name || !form.phone || !form.address) return setError(locale === 'ar' ? 'اكمل البيانات المطلوبة.' : 'Fill the required fields.');
     setBusy(true);
     try {
-      // Only items, quantity, amount and the transfer reference go to the server.
+      // Only items, quantity and amount go to the server. The transfer reference,
+      // name, phone, address and note stay in this browser.
       // Name, phone, address and note stay in this browser and go to the owner
       // privately on WhatsApp.
       const res = await fetch('/api/orders', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ locale, items, total, reference: form.ref }),
+        body: JSON.stringify({ locale, items, total }),
       });
       const json = await res.json();
       if (!res.ok) throw new Error(json.error || 'failed');
