@@ -1,0 +1,206 @@
+[
+  {
+    "id": "ethiopia-yirgacheffe",
+    "slug": "ethiopia-yirgacheffe",
+    "en": {
+      "name": "Ethiopia Yirgacheffe 250g",
+      "desc": "Floral and bright: jasmine, lemon, tea-like body."
+    },
+    "ar": {
+      "name": "إثيوبيا يرجاتشيف ٢٥٠ جم",
+      "desc": "زهور وليمون وجسم زي الشاي."
+    },
+    "price": 380,
+    "category": "beans",
+    "stock": 12,
+    "image": "/products/ethiopia-yirgacheffe.svg",
+    "featured": true
+  },
+  {
+    "id": "brazil-santos",
+    "slug": "brazil-santos",
+    "en": {
+      "name": "Brazil Santos 250g",
+      "desc": "Nutty and chocolatey, sweet with milk."
+    },
+    "ar": {
+      "name": "برازيل سانتوس ٢٥٠ جم",
+      "desc": "مكسرات وشوكولاتة وحلاوة مع اللبن."
+    },
+    "price": 320,
+    "category": "beans",
+    "stock": 13,
+    "image": "/products/brazil-santos.svg",
+    "featured": true
+  },
+  {
+    "id": "colombia-huila",
+    "slug": "colombia-huila",
+    "en": {
+      "name": "Colombia Huila 250g",
+      "desc": "Caramel and red apple, clean finish."
+    },
+    "ar": {
+      "name": "كولومبيا هويلا ٢٥٠ جم",
+      "desc": "كراميل وتفاح أحمر ونهاية نظيفة."
+    },
+    "price": 350,
+    "category": "beans",
+    "stock": 14,
+    "image": "/products/colombia-huila.svg",
+    "featured": false
+  },
+  {
+    "id": "house-blend-1kg",
+    "slug": "house-blend-1kg",
+    "en": {
+      "name": "House blend 1kg",
+      "desc": "Everyday blend for espresso and Turkish coffee."
+    },
+    "ar": {
+      "name": "خلطة البيت ١ كجم",
+      "desc": "خلطة يومية للإسبريسو والقهوة التركي."
+    },
+    "price": 950,
+    "category": "beans",
+    "stock": 15,
+    "image": "/products/house-blend-1kg.svg",
+    "featured": true
+  },
+  {
+    "id": "hand-grinder",
+    "slug": "hand-grinder",
+    "en": {
+      "name": "Hand grinder, steel burr",
+      "desc": "Steel burrs, thirty clicks, fits in a bag."
+    },
+    "ar": {
+      "name": "مطحنة يد ستيل",
+      "desc": "شفرات ستيل و٣٠ درجة وتدخل الشنطة."
+    },
+    "price": 1250,
+    "category": "gear",
+    "stock": 16,
+    "image": "/products/hand-grinder.svg",
+    "featured": true
+  },
+  {
+    "id": "electric-grinder",
+    "slug": "electric-grinder",
+    "en": {
+      "name": "Electric burr grinder",
+      "desc": "Consistent grind for espresso at home."
+    },
+    "ar": {
+      "name": "مطحنة كهربا",
+      "desc": "طحن ثابت للإسبريسو في البيت."
+    },
+    "price": 2900,
+    "category": "gear",
+    "stock": 17,
+    "image": "/products/electric-grinder.svg",
+    "featured": false
+  },
+  {
+    "id": "v60-dripper",
+    "slug": "v60-dripper",
+    "en": {
+      "name": "V60 dripper size 02",
+      "desc": "Plastic dripper with forty paper filters."
+    },
+    "ar": {
+      "name": "قمع V60 مقاس ٠٢",
+      "desc": "قمع بلاستيك مع ٤٠ فلتر ورقي."
+    },
+    "price": 420,
+    "category": "brew",
+    "stock": 18,
+    "image": "/products/v60-dripper.svg",
+    "featured": true
+  },
+  {
+    "id": "french-press",
+    "slug": "french-press",
+    "en": {
+      "name": "French press 600ml",
+      "desc": "Glass and steel, four cups at a time."
+    },
+    "ar": {
+      "name": "فرنش برس ٦٠٠ مل",
+      "desc": "زجاج وستيل، أربع كوبايات مرة واحدة."
+    },
+    "price": 650,
+    "category": "brew",
+    "stock": 19,
+    "image": "/products/french-press.svg",
+    "featured": false
+  },
+  {
+    "id": "moka-pot",
+    "slug": "moka-pot",
+    "en": {
+      "name": "Moka pot, three cups",
+      "desc": "Stovetop brewer that works on gas."
+    },
+    "ar": {
+      "name": "كنكة موكا ٣ كوبايات",
+      "desc": "بتشتغل على البوتاجاز الغاز."
+    },
+    "price": 780,
+    "category": "brew",
+    "stock": 20,
+    "image": "/products/moka-pot.svg",
+    "featured": false
+  },
+  {
+    "id": "scale",
+    "slug": "scale",
+    "en": {
+      "name": "Coffee scale with timer",
+      "desc": "0.1g steps and a built-in timer."
+    },
+    "ar": {
+      "name": "ميزان قهوة بمؤقت",
+      "desc": "دقة ٠.١ جرام ومؤقت مدمج."
+    },
+    "price": 890,
+    "category": "gear",
+    "stock": 21,
+    "image": "/products/scale.svg",
+    "featured": false
+  },
+  {
+    "id": "cup-set",
+    "slug": "cup-set",
+    "en": {
+      "name": "Ceramic cup set of two",
+      "desc": "Thick walls that keep the heat in."
+    },
+    "ar": {
+      "name": "طقم كوبايتين سيراميك",
+      "desc": "حوائط سميكة بتحافظ على السخونة."
+    },
+    "price": 340,
+    "category": "cups",
+    "stock": 22,
+    "image": "/products/cup-set.svg",
+    "featured": false
+  },
+  {
+    "id": "tamper-mat",
+    "slug": "tamper-mat",
+    "en": {
+      "name": "Tamper and mat set",
+      "desc": "58mm tamper with a silicone tamping mat."
+    },
+    "ar": {
+      "name": "تامبر وفرشة",
+      "desc": "تامبر ٥٨ مم مع فرشة سيليكون."
+    },
+    "price": 560,
+    "category": "gear",
+    "stock": 23,
+    "image": "/products/tamper-mat.svg",
+    "featured": false
+  }
+]
